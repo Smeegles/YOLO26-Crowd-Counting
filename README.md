@@ -1,4 +1,4 @@
-\# Examining YOLO26 and Its Built-in Counting and Tracking Solutions for Crowd Counting
+# Examining YOLO26 and Its Built-in Counting and Tracking Solutions for Crowd Counting
 
 
 
@@ -12,7 +12,7 @@ Group 25
 
 
 
-\## 1. Project Overview
+## 1. Project Overview
 
 
 
@@ -42,7 +42,7 @@ The objective is to characterize the trade-offs between detection accuracy, coun
 
 
 
-\## 2. Research Questions
+## 2. Research Questions
 
 
 
@@ -90,7 +90,7 @@ The project includes:
 
 
 
-\## 4. Repository Structure
+## 4. Repository Structure
 
 
 
@@ -158,7 +158,7 @@ CPU-only experiments were performed on the workstation processor. No physical Ra
 
 
 
-\## 6. Software Environment
+## 6. Software Environment
 
 
 
@@ -198,7 +198,7 @@ The complete package inventory is provided in `requirements.txt`.
 
 
 
-\### 6.1 Environment Setup
+### 6.1 Environment Setup
 
 
 
@@ -276,11 +276,11 @@ The reconstruction procedure has not been independently tested in a fresh enviro
 
 
 
-\## 7. Datasets
+## 7. Datasets
 
 
 
-\### 7.1 CrowdHuman
+### 7.1 CrowdHuman
 
 
 
@@ -318,7 +318,7 @@ https://www.crowdhuman.org/
 
 
 
-\### 7.2 MOT20
+### 7.2 MOT20
 
 
 
@@ -366,7 +366,7 @@ Datasets must be obtained separately in accordance with their applicable access 
 
 
 
-\## 8. Experimental Workflow
+## 8. Experimental Workflow
 
 
 
@@ -406,7 +406,7 @@ Some scripts require previously generated outputs, dataset files, model weights,
 
 
 
-\## 9. Reproduction Paths
+## 9. Reproduction Paths
 
 
 
@@ -476,7 +476,7 @@ The final consolidated results are provided in the repository so that the princi
 
 
 
-\## 10. Training Configuration
+## 10. Training Configuration
 
 
 
@@ -516,7 +516,7 @@ The complete methodology and experiment configuration records are provided in th
 
 
 
-\## 11. Principal Experimental Results
+## 11. Principal Experimental Results
 
 
 
@@ -546,7 +546,7 @@ GPU FPS values refer to the controlled, preloaded-image detection benchmark. The
 
 
 
-\### 11.1 Model Selection
+### 11.1 Model Selection
 
 
 
@@ -566,7 +566,7 @@ These recommendations are specific to the evaluated datasets, hardware, and expe
 
 
 
-\## 12. Results and Documentation
+## 12. Results and Documentation
 
 
 
@@ -598,7 +598,7 @@ Verification records and source snapshots are included for experimental traceabi
 
 
 
-\## 13. Limitations
+## 13. Limitations
 
 
 
@@ -630,7 +630,7 @@ Additional details are available in `results/documentation/limitations.md`.
 
 
 
-\## 14. Third-Party Resources
+## 14. Third-Party Resources
 
 
 
@@ -658,15 +658,15 @@ Third-party software, datasets, and model weights remain subject to their respec
 
 
 
-\## 15. Project Contributions
+## 15. Project Contributions
 
 
 
-\*\*Kyle Dattoo:\*\* Development environment setup, experimental implementation, model training, evaluation, benchmarking, result consolidation, and figure generation.
+**Kyle Dattoo:** Development environment setup, experimental implementation, model training, evaluation, benchmarking, result consolidation, and figure generation.
 
 
 
-\*\*Artemis Lee:\*\* Dataset research, literature research, result consolidation, figure generation, report preparation, and Development environment setup.
+**Artemis Lee:** Dataset research, literature research, result consolidation, figure generation, report preparation, and Development environment setup.
 
 
 
@@ -674,7 +674,7 @@ Final contribution descriptions should correspond to the completed academic subm
 
 
 
-\## 16. Licensing and Distribution
+## 16. Licensing and Distribution
 
 
 
