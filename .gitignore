@@ -1,0 +1,75 @@
+
+# ============================================================
+# YOLO26 Crowd Counting Research Project
+# Git exclusion rules
+# ============================================================
+
+# 1. Local datasets and media
+/datasets/
+/images/
+/videos/
+
+# 2. Model weights and exported models
+/models/
+*.pt
+*.pth
+*.onnx
+*.engine
+*.safetensors
+
+# 3. Original experimental outputs
+/outputs/
+/runs/
+
+# 4. Historical environment exports
+/environment_archive/
+/requirements_before_trackeval.txt
+/requirements_after_trackeval.txt
+
+# 5. Python caches and compiled files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# 6. Local Python environments
+.venv/
+venv/
+env/
+.env
+.env.*
+!.env.example
+
+# 7. IDE configuration
+.spyproject/
+.spyderproject/
+.spyderworkspace/
+.vscode/
+.idea/
+
+# 8. Credentials and local configuration
+credentials.json
+secrets.json
+settings.json
+*.pem
+*.key
+
+# 9. Operating system files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# 10. Temporary files
+*.tmp
+*.bak
+*.log
+*~
+
+# 11. Local archives
+*.zip
+*.7z
+*.rar
+*.tar
+*.tar.gz

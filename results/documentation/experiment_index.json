@@ -1,0 +1,39 @@
+{
+    "project_root": "C:\\Dev\\Projects\\YOLO26",
+    "data_root": "D:\\YOLO26",
+    "scripts_directory": "C:\\Dev\\Projects\\YOLO26\\scripts",
+    "earlier_outputs_directory": "C:\\Dev\\Projects\\YOLO26\\outputs",
+    "datasets_directory": "D:\\YOLO26\\datasets",
+    "models_directory": "D:\\YOLO26\\models",
+    "experiments": {
+        "training": "D:\\YOLO26\\runs\\training\\full\\20261214_132954",
+        "model_verification": "D:\\YOLO26\\runs\\evaluation\\model_verification",
+        "detection_counting": "D:\\YOLO26\\runs\\evaluation\\detection_counting\\20261216_001550",
+        "mot20_tracking": "D:\\YOLO26\\runs\\evaluation\\mot20",
+        "trackeval": "D:\\YOLO26\\runs\\evaluation\\mot20\\trackeval_results\\full",
+        "hardware_benchmark": "D:\\YOLO26\\runs\\evaluation\\hardware_benchmark\\20261216_021155_full"
+    },
+    "source_files": {
+        "training_summary": "D:\\YOLO26\\runs\\training\\full\\20261214_132954\\combined_training_summary.json",
+        "training_configuration": "D:\\YOLO26\\runs\\training\\full\\20261214_132954\\experiment_configuration.json",
+        "training_completion": "D:\\YOLO26\\runs\\training\\full\\20261214_132954\\final_sequence_summary.json",
+        "model_verification": "D:\\YOLO26\\runs\\evaluation\\model_verification\\model_verification_summary.json",
+        "detection_comparison": "D:\\YOLO26\\runs\\evaluation\\detection_counting\\20261216_001550\\model_comparison.csv",
+        "crowd_size_comparison": "D:\\YOLO26\\runs\\evaluation\\detection_counting\\20261216_001550\\crowd_size_comparison.csv",
+        "detection_configuration": "D:\\YOLO26\\runs\\evaluation\\detection_counting\\20261216_001550\\experiment_configuration.json",
+        "detection_completion": "D:\\YOLO26\\runs\\evaluation\\detection_counting\\20261216_001550\\final_sequence_summary.json",
+        "tracking_metrics": "D:\\YOLO26\\runs\\evaluation\\mot20\\trackeval_results\\full\\combined_tracking_metrics.csv",
+        "tracking_counting_metrics": "D:\\YOLO26\\runs\\evaluation\\mot20\\trackeval_results\\full\\combined_counting_metrics.csv",
+        "tracking_completion": "D:\\YOLO26\\runs\\evaluation\\mot20\\trackeval_results\\full\\final_summary.json",
+        "hardware_comparison": "D:\\YOLO26\\runs\\evaluation\\hardware_benchmark\\20261216_021155_full\\benchmark_comparison.csv",
+        "hardware_runs": "D:\\YOLO26\\runs\\evaluation\\hardware_benchmark\\20261216_021155_full\\benchmark_runs.csv",
+        "precision_agreement": "D:\\YOLO26\\runs\\evaluation\\hardware_benchmark\\20261216_021155_full\\precision_agreement.csv",
+        "hardware_configuration": "D:\\YOLO26\\runs\\evaluation\\hardware_benchmark\\20261216_021155_full\\experiment_configuration.json",
+        "hardware_completion": "D:\\YOLO26\\runs\\evaluation\\hardware_benchmark\\20261216_021155_full\\final_summary.json",
+        "custom_nano_epochs": "D:\\YOLO26\\runs\\training\\full\\20261214_132954\\custom_nano\\results.csv",
+        "custom_small_epochs": "D:\\YOLO26\\runs\\training\\full\\20261214_132954\\custom_small\\results.csv",
+        "custom_medium_epochs": "D:\\YOLO26\\runs\\training\\full\\20261214_132954\\custom_medium\\results.csv"
+    },
+    "pilot_results_excluded": true,
+    "original_results_modified": false
+}

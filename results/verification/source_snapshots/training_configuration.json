@@ -1,0 +1,75 @@
+{
+    "run_id": "20261214_132954",
+    "dataset_yaml": "D:\\YOLO26\\datasets\\prepared\\CrowdHuman_5000_1000_seed42\\data.yaml",
+    "dataset_yaml_sha256": "e8f80bd2fd25d9e3e65958ee16b294c97596ccf05efb62c9ba926c0577ee75af",
+    "training_images": 5000,
+    "validation_images": 1000,
+    "model_configurations": {
+        "nano": {
+            "weights": "yolo26n.pt",
+            "batch_size": 16
+        },
+        "small": {
+            "weights": "yolo26s.pt",
+            "batch_size": 16
+        },
+        "medium": {
+            "weights": "yolo26m.pt",
+            "batch_size": 8
+        }
+    },
+    "training_parameters": {
+        "epochs": 40,
+        "imgsz": 640,
+        "workers": 4,
+        "device": 0,
+        "optimizer": "AdamW",
+        "lr0": 0.002,
+        "lrf": 0.01,
+        "momentum": 0.9,
+        "weight_decay": 0.0005,
+        "nbs": 64,
+        "warmup_epochs": 3.0,
+        "warmup_momentum": 0.8,
+        "warmup_bias_lr": 0.1,
+        "cos_lr": false,
+        "mosaic": 1.0,
+        "close_mosaic": 10,
+        "fliplr": 0.5,
+        "flipud": 0.0,
+        "translate": 0.1,
+        "scale": 0.5,
+        "hsv_h": 0.015,
+        "hsv_s": 0.7,
+        "hsv_v": 0.4,
+        "degrees": 0.0,
+        "shear": 0.0,
+        "perspective": 0.0,
+        "mixup": 0.0,
+        "cutmix": 0.0,
+        "copy_paste": 0.0,
+        "pretrained": true,
+        "amp": true,
+        "cache": false,
+        "seed": 42,
+        "deterministic": true,
+        "fraction": 1.0,
+        "val": true,
+        "max_det": 500,
+        "save": true,
+        "save_period": 5,
+        "patience": 0,
+        "plots": true,
+        "verbose": true,
+        "exist_ok": false
+    },
+    "pretrained_sha256": {
+        "nano": "9b09cc8bf347f0fc8a5f7657480587f25db09b34bf33b0652110fb03a8ad4fef",
+        "small": "646f8bc3fe0a656803d95c294f7852321748cb29d13466a1af8862e2db384a1b",
+        "medium": "401cea9ab23ad19246ff7744859816bc599f350e93c9dd30367b6f0a0745d0b7"
+    },
+    "python_executable": "C:\\Dev\\miniforge3\\envs\\yolo26\\python.exe",
+    "python_version": "3.12.16 | packaged by conda-forge | (main, Oct 26 2026, 11:29:01) [MSC v.1944 64 bit (AMD64)]",
+    "psutil_version": "7.2.2",
+    "monitor_interval_seconds": 2.0
+}

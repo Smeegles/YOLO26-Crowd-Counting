@@ -1,0 +1,14 @@
+
+# Preserve original file bytes and line endings.
+# Experimental scripts and research records use SHA-256 hashes.
+* -text
+
+# Identify binary research figures and model files.
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.pdf binary
+*.mp4 binary
+*.pt binary
+*.pth binary
+*.npz binary

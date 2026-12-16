@@ -1,0 +1,8 @@
+{
+    "run_id": "20261214_132954",
+    "successful_models": 3,
+    "requested_models": 3,
+    "sequence_elapsed_seconds": 8196.224,
+    "training_directory": "D:\\YOLO26\\runs\\training\\full\\20261214_132954",
+    "custom_model_directory": "D:\\YOLO26\\models\\custom\\20261214_132954"
+}

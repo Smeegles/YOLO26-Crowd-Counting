@@ -1,0 +1,9 @@
+{
+    "run_id": "20261216_001550",
+    "successful_models": 6,
+    "requested_models": 6,
+    "total_model_image_evaluations": 6000,
+    "sequence_seconds": 182.0290648999944,
+    "sequence_minutes": 3.0338177483332402,
+    "output_directory": "D:\\YOLO26\\runs\\evaluation\\detection_counting\\20261216_001550"
+}

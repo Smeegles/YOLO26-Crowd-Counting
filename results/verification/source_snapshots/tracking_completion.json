@@ -1,0 +1,9 @@
+{
+    "mode": "full",
+    "models_evaluated": 6,
+    "sequences_per_model": 4,
+    "checks_passed": 270,
+    "checks_total": 270,
+    "elapsed_seconds": 124.28359970002202,
+    "successful": true
+}

@@ -1,0 +1,92 @@
+{
+    "requested_models": 6,
+    "successful_models": 6,
+    "pytorch_version": "2.11.0+cu128",
+    "gpu": "NVIDIA GeForce RTX 4080 Laptop GPU",
+    "models": [
+        {
+            "model": "pretrained_nano",
+            "model_path": "D:\\YOLO26\\models\\pretrained\\yolo26n.pt",
+            "successful": true,
+            "file_size_bytes": 5544453,
+            "sha256": "9b09cc8bf347f0fc8a5f7657480587f25db09b34bf33b0652110fb03a8ad4fef",
+            "export_hash_matches": null,
+            "number_of_classes": 80,
+            "parameter_count": 2572280,
+            "prediction_device": "cuda:0",
+            "actual_device": "cuda:0",
+            "actual_dtype": "torch.float32",
+            "test_detection_count": 0
+        },
+        {
+            "model": "pretrained_small",
+            "model_path": "D:\\YOLO26\\models\\pretrained\\yolo26s.pt",
+            "successful": true,
+            "file_size_bytes": 20422725,
+            "sha256": "646f8bc3fe0a656803d95c294f7852321748cb29d13466a1af8862e2db384a1b",
+            "export_hash_matches": null,
+            "number_of_classes": 80,
+            "parameter_count": 10009784,
+            "prediction_device": "cuda:0",
+            "actual_device": "cuda:0",
+            "actual_dtype": "torch.float32",
+            "test_detection_count": 0
+        },
+        {
+            "model": "pretrained_medium",
+            "model_path": "D:\\YOLO26\\models\\pretrained\\yolo26m.pt",
+            "successful": true,
+            "file_size_bytes": 44255705,
+            "sha256": "401cea9ab23ad19246ff7744859816bc599f350e93c9dd30367b6f0a0745d0b7",
+            "export_hash_matches": null,
+            "number_of_classes": 80,
+            "parameter_count": 21896248,
+            "prediction_device": "cuda:0",
+            "actual_device": "cuda:0",
+            "actual_dtype": "torch.float32",
+            "test_detection_count": 0
+        },
+        {
+            "model": "custom_nano",
+            "model_path": "D:\\YOLO26\\models\\custom\\20261214_132954\\yolo26n_crowdhuman_40ep_best.pt",
+            "successful": true,
+            "file_size_bytes": 5436293,
+            "sha256": "5bd6f1e19ff71ccaf15c2ac3318d59b86117571648e3f4eab1cc644be3d8c971",
+            "export_hash_matches": true,
+            "number_of_classes": 1,
+            "parameter_count": 2533886,
+            "prediction_device": "cuda:0",
+            "actual_device": "cuda:0",
+            "actual_dtype": "torch.float32",
+            "test_detection_count": 0
+        },
+        {
+            "model": "custom_small",
+            "model_path": "D:\\YOLO26\\models\\custom\\20261214_132954\\yolo26s_crowdhuman_40ep_best.pt",
+            "successful": true,
+            "file_size_bytes": 20289221,
+            "sha256": "597338c99f2203ed2379d2d4c367503102ecb0702e6853a9abbf344bf4699e2f",
+            "export_hash_matches": true,
+            "number_of_classes": 1,
+            "parameter_count": 9948638,
+            "prediction_device": "cuda:0",
+            "actual_device": "cuda:0",
+            "actual_dtype": "torch.float32",
+            "test_detection_count": 0
+        },
+        {
+            "model": "custom_medium",
+            "model_path": "D:\\YOLO26\\models\\custom\\20261214_132954\\yolo26m_crowdhuman_40ep_best.pt",
+            "successful": true,
+            "file_size_bytes": 43999257,
+            "sha256": "9380c65f26168fb00c1f8cf3cf3e5cd335d5a270ca8f196a25bc3e42ef37ccf9",
+            "export_hash_matches": true,
+            "number_of_classes": 1,
+            "parameter_count": 21774430,
+            "prediction_device": "cuda:0",
+            "actual_device": "cuda:0",
+            "actual_dtype": "torch.float32",
+            "test_detection_count": 2
+        }
+    ]
+}

@@ -1,0 +1,10 @@
+{
+    "mode": "full",
+    "requested_runs": 30,
+    "completed_runs": 30,
+    "total_measured_frames": 9000,
+    "checks_passed": 240,
+    "checks_total": 240,
+    "elapsed_seconds": 576.6707604000112,
+    "successful": true
+}

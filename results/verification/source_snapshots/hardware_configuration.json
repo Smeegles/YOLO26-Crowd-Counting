@@ -1,0 +1,104 @@
+{
+    "mode": "full",
+    "torch_version": "2.11.0+cu128",
+    "ultralytics_version": "8.4.220",
+    "opencv_version": "5.1.0",
+    "cuda_runtime": "12.8",
+    "gpu_name": "NVIDIA GeForce RTX 4080 Laptop GPU",
+    "physical_cpu_cores": 16,
+    "logical_cpu_cores": 32,
+    "cpu_intraop_threads": 16,
+    "cpu_interop_threads": 16,
+    "opencv_threads": 1,
+    "image_size": 640,
+    "confidence": 0.25,
+    "max_detections": 500,
+    "batch_size": 1,
+    "warmup_frames": 20,
+    "measured_frames": 300,
+    "repetitions": 3,
+    "sequence": "MOT20-03",
+    "source_fps": 25,
+    "cooldown_seconds": 15,
+    "resource_interval_seconds": 0.5,
+    "configurations": [
+        {
+            "name": "pretrained_nano_gpu_fp32",
+            "model": "pretrained_nano",
+            "device": "0",
+            "precision": 32
+        },
+        {
+            "name": "custom_nano_gpu_fp32",
+            "model": "custom_nano",
+            "device": "0",
+            "precision": 32
+        },
+        {
+            "name": "pretrained_small_gpu_fp32",
+            "model": "pretrained_small",
+            "device": "0",
+            "precision": 32
+        },
+        {
+            "name": "custom_small_gpu_fp32",
+            "model": "custom_small",
+            "device": "0",
+            "precision": 32
+        },
+        {
+            "name": "pretrained_medium_gpu_fp32",
+            "model": "pretrained_medium",
+            "device": "0",
+            "precision": 32
+        },
+        {
+            "name": "custom_medium_gpu_fp32",
+            "model": "custom_medium",
+            "device": "0",
+            "precision": 32
+        },
+        {
+            "name": "pretrained_nano_cpu_fp32",
+            "model": "pretrained_nano",
+            "device": "cpu",
+            "precision": 32
+        },
+        {
+            "name": "pretrained_nano_gpu_fp16",
+            "model": "pretrained_nano",
+            "device": "0",
+            "precision": 16
+        },
+        {
+            "name": "custom_nano_cpu_fp32",
+            "model": "custom_nano",
+            "device": "cpu",
+            "precision": 32
+        },
+        {
+            "name": "custom_nano_gpu_fp16",
+            "model": "custom_nano",
+            "device": "0",
+            "precision": 16
+        }
+    ],
+    "model_paths": {
+        "pretrained_nano": "D:\\YOLO26\\models\\pretrained\\yolo26n.pt",
+        "pretrained_small": "D:\\YOLO26\\models\\pretrained\\yolo26s.pt",
+        "pretrained_medium": "D:\\YOLO26\\models\\pretrained\\yolo26m.pt",
+        "custom_nano": "D:\\YOLO26\\models\\custom\\20261214_132954\\yolo26n_crowdhuman_40ep_best.pt",
+        "custom_small": "D:\\YOLO26\\models\\custom\\20261214_132954\\yolo26s_crowdhuman_40ep_best.pt",
+        "custom_medium": "D:\\YOLO26\\models\\custom\\20261214_132954\\yolo26m_crowdhuman_40ep_best.pt"
+    },
+    "model_sha256": {
+        "pretrained_nano": "9b09cc8bf347f0fc8a5f7657480587f25db09b34bf33b0652110fb03a8ad4fef",
+        "pretrained_small": "646f8bc3fe0a656803d95c294f7852321748cb29d13466a1af8862e2db384a1b",
+        "pretrained_medium": "401cea9ab23ad19246ff7744859816bc599f350e93c9dd30367b6f0a0745d0b7",
+        "custom_nano": "5bd6f1e19ff71ccaf15c2ac3318d59b86117571648e3f4eab1cc644be3d8c971",
+        "custom_small": "597338c99f2203ed2379d2d4c367503102ecb0702e6853a9abbf344bf4699e2f",
+        "custom_medium": "9380c65f26168fb00c1f8cf3cf3e5cd335d5a270ca8f196a25bc3e42ef37ccf9"
+    },
+    "script_sha256": "f828cec51e29f00479f45a8873a0421e8dcc1f140342a87649a63c15b24b1bc9",
+    "ground_truth_sha256": "d3ed2ed31a81c72e196261b190270c183963839bf582062ebf2095a742cce2b1"
+}

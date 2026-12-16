@@ -1,0 +1,227 @@
+[
+    {
+        "figure": "01_training_validation_map",
+        "title": "Training validation mAP",
+        "caption": "Validation mAP50 and mAP50-95 across 40 training epochs for YOLO26 Nano, Small and Medium. The vertical dotted line marks the transition to the final ten epochs without mosaic augmentation.",
+        "source_tables": [
+            "training_epoch_results.csv"
+        ],
+        "interpretation_note": "The curves describe validation performance under a fixed training budget. They do not establish independent test-set performance or prove complete convergence.",
+        "png_path": "figures\\png\\01_training_validation_map.png",
+        "pdf_path": "figures\\pdf\\01_training_validation_map.pdf",
+        "png_size_bytes": 189742,
+        "pdf_size_bytes": 24921,
+        "png_sha256": "21d5fed40f998d875fcb5643d9475dcb77a94a2529a91cff78a1dc2444b4d537",
+        "pdf_sha256": "fd64296d482b2013065e03ff44daa49a1b7891123985c4eee9d5807506668d60"
+    },
+    {
+        "figure": "02_training_validation_losses",
+        "title": "Training and validation losses",
+        "caption": "Training and validation bounding-box and classification losses across the 40-epoch training budget.",
+        "source_tables": [
+            "training_epoch_results.csv"
+        ],
+        "interpretation_note": "Changes near epoch 31 coincide with the mosaic schedule transition. This does not establish a causal relationship.",
+        "png_path": "figures\\png\\02_training_validation_losses.png",
+        "pdf_path": "figures\\pdf\\02_training_validation_losses.pdf",
+        "png_size_bytes": 336644,
+        "pdf_size_bytes": 33994,
+        "png_sha256": "8f77f8e2c518664e50ebb0c80c4b5265f48ad0fe96fd879eb36a8e27314fbcf7",
+        "pdf_sha256": "29e55bf2fb6956e40b273d9efdde12a8d002e9c4b8d5eedf8e52db2a5174e552"
+    },
+    {
+        "figure": "03_detection_accuracy",
+        "title": "Pretrained and custom detection accuracy",
+        "caption": "Detection AP50 and AP50-95 for six YOLO26 models evaluated on 1,000 prepared CrowdHuman validation images.",
+        "source_tables": [
+            "master_model_comparison.csv"
+        ],
+        "interpretation_note": "AP is calculated by the project's custom evaluation implementation. The validation subset was also used for checkpoint selection.",
+        "png_path": "figures\\png\\03_detection_accuracy.png",
+        "pdf_path": "figures\\pdf\\03_detection_accuracy.pdf",
+        "png_size_bytes": 88340,
+        "pdf_size_bytes": 24341,
+        "png_sha256": "083ec7f0683b4a8f26279059cae94aaa7a5ef6d441a2b966fceca9e4c500e662",
+        "pdf_sha256": "773fb6200bbbafcd4455186dd862c154dfd726d2b1ec28bfce3f96a456e3ef9f"
+    },
+    {
+        "figure": "04_crowdhuman_counting_error",
+        "title": "CrowdHuman counting errors",
+        "caption": "Occupancy counting MAE and RMSE for pretrained and custom models at a confidence threshold of 0.25.",
+        "source_tables": [
+            "master_model_comparison.csv"
+        ],
+        "interpretation_note": "Lower values indicate smaller counting errors.",
+        "png_path": "figures\\png\\04_crowdhuman_counting_error.png",
+        "pdf_path": "figures\\pdf\\04_crowdhuman_counting_error.pdf",
+        "png_size_bytes": 117775,
+        "pdf_size_bytes": 26100,
+        "png_sha256": "46b31fbf462942fc9695cb8761d704abe224acc4ad99ef5086013d5a4cafffc0",
+        "pdf_sha256": "fad6c53afe99460aaf1ea922d78449522bca3d409861b2842529eaa970eca37f"
+    },
+    {
+        "figure": "05_counting_by_crowd_size",
+        "title": "Counting performance by crowd size",
+        "caption": "Counting MAE across five ground-truth occupancy categories. Sample counts are shown beneath each category.",
+        "source_tables": [
+            "crowd_size_comparison.csv"
+        ],
+        "interpretation_note": "Crowd size is not physical density. The largest category contains only 18 images. Both panels use the same vertical scale.",
+        "png_path": "figures\\png\\05_counting_by_crowd_size.png",
+        "pdf_path": "figures\\pdf\\05_counting_by_crowd_size.pdf",
+        "png_size_bytes": 131541,
+        "pdf_size_bytes": 26080,
+        "png_sha256": "b3ca0c7322971f23812c14872a17ea7876641668fd47e967a639f676f5b21cf5",
+        "pdf_sha256": "98b2d501cbe75eab4243d62b8b7e98cd7192e3ff32c0de9c1bffc0427000aa02"
+    },
+    {
+        "figure": "06_mot20_tracking_metrics",
+        "title": "MOT20 tracking accuracy",
+        "caption": "Combined HOTA, MOTA and IDF1 across four annotated MOT20 sequences for pretrained and custom YOLO26 models using ByteTrack.",
+        "source_tables": [
+            "master_model_comparison.csv"
+        ],
+        "interpretation_note": "These are local TrackEval results on annotated MOT20 training sequences, not official test leaderboard scores.",
+        "png_path": "figures\\png\\06_mot20_tracking_metrics.png",
+        "pdf_path": "figures\\pdf\\06_mot20_tracking_metrics.pdf",
+        "png_size_bytes": 83177,
+        "pdf_size_bytes": 26000,
+        "png_sha256": "8c72248989b2ed9df09ef803829c00bea8bf5289ff2c807d2af5f32c81ade0fe",
+        "pdf_sha256": "a1a19508cfcd2b6e61e754a9f8a31b3679ddf2fb3d5e6e5fc2446d68a30bfdff"
+    },
+    {
+        "figure": "07_detection_vs_tracking_counting",
+        "title": "Detection and tracking occupancy errors",
+        "caption": "Combined MOT20 occupancy MAE using frame-level detections and ByteTrack tracking outputs.",
+        "source_tables": [
+            "master_model_comparison.csv"
+        ],
+        "interpretation_note": "Panels use different vertical scales to expose within-group differences. Combined errors are calculated across all 8,931 frames.",
+        "png_path": "figures\\png\\07_detection_vs_tracking_counting.png",
+        "pdf_path": "figures\\pdf\\07_detection_vs_tracking_counting.pdf",
+        "png_size_bytes": 99338,
+        "pdf_size_bytes": 24457,
+        "png_sha256": "4927050acd5c3194e6f190251c4b4fe35fd78978db13f8cb577255c7b627852c",
+        "pdf_sha256": "dfa870b44619958e1bfcac5b32fc0022a23af9695ccb7f1476ec47c3b9daa822"
+    },
+    {
+        "figure": "08_training_costs",
+        "title": "Custom model training costs",
+        "caption": "Training subprocess duration and estimated GPU energy for the three 40-epoch custom training runs.",
+        "source_tables": [
+            "master_model_comparison.csv"
+        ],
+        "interpretation_note": "Energy estimates are based on sampled GPU power and exclude CPU and other system energy consumption.",
+        "png_path": "figures\\png\\08_training_costs.png",
+        "pdf_path": "figures\\pdf\\08_training_costs.pdf",
+        "png_size_bytes": 87112,
+        "pdf_size_bytes": 24384,
+        "png_sha256": "7ceafccb965c85d0675a329245b6575802781246d4e86c64493993308cb090cd",
+        "pdf_sha256": "bab2bc191e36a145bc3ce5cb185c173ee5281b1ee68039741bff108bc2f6ad31"
+    },
+    {
+        "figure": "09_model_complexity",
+        "title": "Model parameter counts and checkpoint sizes",
+        "caption": "Parameter counts and saved checkpoint sizes for pretrained and custom YOLO26 models.",
+        "source_tables": [
+            "master_model_comparison.csv"
+        ],
+        "interpretation_note": "Checkpoint storage is not equivalent to inference memory usage.",
+        "png_path": "figures\\png\\09_model_complexity.png",
+        "pdf_path": "figures\\pdf\\09_model_complexity.pdf",
+        "png_size_bytes": 103599,
+        "pdf_size_bytes": 26398,
+        "png_sha256": "c4f5d055a6933197bc4195f7fcca8ee40d81275b72163eaf00ec8d39ae6479fb",
+        "pdf_sha256": "f0c939f4eb45bbb2c636ad7d17bc3b7433f0a01bd3912b0776aa996e9e2d2289"
+    },
+    {
+        "figure": "10_gpu_fp32_performance",
+        "title": "GPU FP32 detection performance",
+        "caption": "Mean detection-only throughput and mean per-run P95 latency across three 300-frame benchmark repetitions. Throughput error bars indicate one sample standard deviation.",
+        "source_tables": [
+            "master_model_comparison.csv"
+        ],
+        "interpretation_note": "Timing excludes image decoding, tracking, display and encoding. The 25 FPS line is the source frame rate, not a measured live pipeline rate.",
+        "png_path": "figures\\png\\10_gpu_fp32_performance.png",
+        "pdf_path": "figures\\pdf\\10_gpu_fp32_performance.pdf",
+        "png_size_bytes": 133429,
+        "pdf_size_bytes": 27774,
+        "png_sha256": "1d74e098e9decb47f073b95dfeb27ff7a2e91be30c6fc83a21f808f6d2cd11ff",
+        "pdf_sha256": "f62207ac0d8103cb4d11f01f6741678fff7e69ca541a30682de9fe8968d571cb"
+    },
+    {
+        "figure": "11_cpu_gpu_precision_comparison",
+        "title": "Nano CPU, GPU and precision comparison",
+        "caption": "Pretrained and custom Nano inference performance using CPU FP32, GPU FP32 and GPU FP16. Error bars represent one sample standard deviation across three repetitions.",
+        "source_tables": [
+            "hardware_comparison.csv"
+        ],
+        "interpretation_note": "CPU results apply to the tested Ryzen 9 workstation. Thread configuration changed during the experiment, limiting causal interpretation of precision differences.",
+        "png_path": "figures\\png\\11_cpu_gpu_precision_comparison.png",
+        "pdf_path": "figures\\pdf\\11_cpu_gpu_precision_comparison.pdf",
+        "png_size_bytes": 100180,
+        "pdf_size_bytes": 26044,
+        "png_sha256": "07ab7b8179a30747441c7e1fe9b5408ee58f314fed1144fc69a6fd2894cf39d1",
+        "pdf_sha256": "7051f0aac866ab37eab7ceb73216ab2f1cb18bbe9191fba9128ae4d9716d11ef"
+    },
+    {
+        "figure": "12_gpu_resource_requirements",
+        "title": "GPU inference resource requirements",
+        "caption": "Peak allocated and total GPU memory, mean sampled GPU power and estimated GPU energy per frame during the FP32 detection benchmark.",
+        "source_tables": [
+            "master_model_comparison.csv"
+        ],
+        "interpretation_note": "Memory peaks are maxima across repetitions. Total GPU memory includes background and non-PyTorch allocations. Energy estimates use sparse sampled power measurements.",
+        "png_path": "figures\\png\\12_gpu_resource_requirements.png",
+        "pdf_path": "figures\\pdf\\12_gpu_resource_requirements.pdf",
+        "png_size_bytes": 243736,
+        "pdf_size_bytes": 34259,
+        "png_sha256": "c3c071310f388f6701b88428798956a3a8100f063a4ef2c8722b17f5934d8638",
+        "pdf_sha256": "170ad5ce3be00e9ad793bc4d674356d0de7f623beaef235468b724dc50e5aec3"
+    },
+    {
+        "figure": "13_accuracy_speed_tradeoffs",
+        "title": "Accuracy and speed trade-offs",
+        "caption": "Model accuracy versus GPU FP32 detection throughput. Panel (a) combines CrowdHuman AP with MOT20-03 benchmark throughput. Panel (b) uses counting MAE and throughput from the same benchmark workload. P denotes pretrained and C denotes custom.",
+        "source_tables": [
+            "master_model_comparison.csv"
+        ],
+        "interpretation_note": "Panel (a) is a cross-workload comparison. Panel (b) is a same-workload comparison. Neither represents complete live tracking pipeline performance.",
+        "png_path": "figures\\png\\13_accuracy_speed_tradeoffs.png",
+        "pdf_path": "figures\\pdf\\13_accuracy_speed_tradeoffs.pdf",
+        "png_size_bytes": 107917,
+        "pdf_size_bytes": 27273,
+        "png_sha256": "6b046750797b501ba113bd0289b66eac2830d8d1c5a6300815e14a6f8794a4fb",
+        "pdf_sha256": "7972c21c0b2e0df3c269542d783702c0459099629b5d852c73dab3c9101eb31a"
+    },
+    {
+        "figure": "14_custom_training_improvements",
+        "title": "Relative improvements from custom training",
+        "caption": "Relative improvements from custom training compared with matched pretrained model sizes. Positive values indicate increased accuracy or reduced counting error.",
+        "source_tables": [
+            "custom_training_improvements.csv"
+        ],
+        "interpretation_note": "Relative percentages are not percentage point changes. Large relative HOTA gains partly reflect low pretrained baselines.",
+        "png_path": "figures\\png\\14_custom_training_improvements.png",
+        "pdf_path": "figures\\pdf\\14_custom_training_improvements.pdf",
+        "png_size_bytes": 92135,
+        "pdf_size_bytes": 16440,
+        "png_sha256": "5f3b9e285d0f9abc31eb35e44e0e7be1ec97d0f4e2e537eb4b8ac15e59b6215d",
+        "pdf_sha256": "f30b545e1db06467e0e0c6613572cd06666dc8b5628a6c8c17676c29505f4710"
+    },
+    {
+        "figure": "15_fp16_count_agreement",
+        "title": "FP32 and FP16 counting agreement",
+        "caption": "Frame-level count agreement and mean absolute count difference between GPU FP32 and GPU FP16 Nano inference, averaged across three paired repetitions.",
+        "source_tables": [
+            "precision_agreement.csv"
+        ],
+        "interpretation_note": "Count agreement does not establish identical bounding boxes, confidence scores or detection identities. The same 300 frames were reused in each repetition.",
+        "png_path": "figures\\png\\15_fp16_count_agreement.png",
+        "pdf_path": "figures\\pdf\\15_fp16_count_agreement.pdf",
+        "png_size_bytes": 79472,
+        "pdf_size_bytes": 35587,
+        "png_sha256": "447716b64238e5441ee44f783e08b7302cc1075e66fe3f3c8a3a86a36d8677ca",
+        "pdf_sha256": "cb3b3a83f63d072bfadc0bc2d71d218df03ac30d48f635d21a107a9157777446"
+    }
+]
