@@ -1,0 +1,26 @@
+{
+    "source_table": "D:\\YOLO26\\runs\\final_analysis\\20261216_025243\\tables\\master_model_comparison.csv",
+    "source_sha256": "5cb982cd8fe6f18ce5c240e3b8e383b369f51cc18e8c12898f30533492da97a2",
+    "leaderboard_source": "Artemis supplied table, report reference [13]; not independently verified",
+    "leaderboard_statistics_percent": {
+        "HOTA": {
+            "minimum": 30.5,
+            "mean": 54.84693276,
+            "maximum": 67.4694
+        },
+        "MOTA": {
+            "minimum": 39.9862,
+            "mean": 68.00637845,
+            "maximum": 79.5337
+        },
+        "IDF1": {
+            "minimum": 35.6426,
+            "mean": 68.06143362,
+            "maximum": 83.8833
+        }
+    },
+    "caption": "Local YOLO26 + ByteTrack results on annotated MOT20 training sequences compared with supplied MOT20 leaderboard statistics. Dashed lines indicate leaderboard means; shaded bands indicate minimum-to-maximum ranges. Evaluation partitions and training configurations differ, so comparisons are contextual only.",
+    "png_sha256": "a5c42b4b7401bf5d0ae8a1326dc33a68e00a03b76eaa91a81773dd2b1a8258bd",
+    "pdf_sha256": "10283645b02a0035bc502a4a306305a72070b104900cd99d17012200cc9c30d3",
+    "successful": true
+}
